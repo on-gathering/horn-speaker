@@ -78,8 +78,7 @@ Tested printer: Bambu Lab H2D (build volume 325 × 320 × 325 mm). / 使用機�
 - Top / bottom shell layers: 5
 - Infill: 15–20% gyroid; 100% around the flange bolt holes, the throat part, and the thread adapter / フランジのボルト穴の周り、喉、ねじ部は100%
 - Nozzle 245–255 °C, bed 70–75 °C, part fan 30–50%
-- Orientation: axis vertical, **large end down**. Supports are usually not needed. / 軸を縦に、**大きい側を下に**。サポートは、ほぼ不要
-- Brim: 5 mm
+- Anti-tipping ribs: tall, narrow parts can fall over while printing, so some parts include thin vertical ribs on the inside as part of the model. Cut or break them off after printing and sand the surface smooth. / 倒れ止めのリブ：背が高く細い部品は、印刷中に倒れることがあります。そのため、一部の部品には、内側に、細い縦長のリブを、モデルの一部として付けています。印刷後に、切り取るか折って、表面を研磨してください。
 - Do not heat the chamber for PETG. / PETGではチャンバー加熱は不要
 
 These are starting values. Print a small test piece first. / 出発点の値です。先に、小さい試験片で確かめてください。
