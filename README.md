@@ -57,7 +57,6 @@ TU-730Aは、200Hz以上が仕様です。ドライバーを守るため、**150
 
 ```
 stl/      STL files, one per part / 部品ごとのSTL
-3mf/      3MF files with slicer settings (Bambu Studio) / 印刷設定つきの3MF
 LICENSE
 README.md
 ```
