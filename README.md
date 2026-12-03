@@ -58,13 +58,12 @@ TU-730Aは、200Hz以上が仕様です。ドライバーを守るため、**150
 ```
 stl/      STL files, one per part / 部品ごとのSTL
 3mf/      3MF files with slicer settings (Bambu Studio) / 印刷設定つきの3MF
-images/   Photos (optional) / 写真（任意）
 LICENSE
 README.md
 ```
 
 More folders (for example CAD source files or a build guide) may be added later.
-CADの元データや、作り方の文書などは、あとで足すかもしれません。
+CADの元データや、作り方の文書などは、追加予定です。
 
 **Part names / 部品名**
 Part names are written in the file names. The number of copies to print is written in the file name or in this README.
